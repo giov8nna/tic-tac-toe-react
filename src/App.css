@@ -1,0 +1,41 @@
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #f4f7fb;
+  background: #101827;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at 15% 15%, rgba(47, 115, 180, 0.22), transparent 32rem),
+    radial-gradient(circle at 90% 85%, rgba(22, 163, 142, 0.16), transparent 30rem),
+    #101827;
+}
+
+button {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 32px 16px;
+}
+
+.app h1 {
+  margin: 0;
+  font-size: clamp(2rem, 7vw, 2.5rem);
+  letter-spacing: -0.04em;
+}
